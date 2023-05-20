@@ -9,4 +9,4 @@ Learning Game Boy programming step by step. Let's start game programming with As
 ## Demo
 https://emutyworks.github.io/GBCMapEditor/
 
-[![GBCMapEditor](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![GBCMapEditor](https://img.youtube.com/vi/42A9a3Ad1zE/0.jpg)](https://www.youtube.com/watch?v=42A9a3Ad1zE)
