@@ -1,1 +1,11 @@
-Welcome to the GBCMapEditor wiki!
+Editor to Tile Maps for Game Boy Color.
+
+## Related project
+* [Learning GB Programming: Car Game](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game)  
+This is a game for Game Boy Color that I am currently developing in Assembly language. 
+* [Learning GB Programming](https://github.com/emutyworks/Learning-GB-Programming/wiki)   
+Learning Game Boy programming step by step. Let's start game programming with Assembly language.
+
+## Demo
+
+[![GBCMapEditor](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
