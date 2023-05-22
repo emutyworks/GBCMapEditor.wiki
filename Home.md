@@ -5,8 +5,6 @@ Editor to Tile Maps for Game Boy Color.
 This is a game for Game Boy Color that I am currently developing in Assembly language. 
 * [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)  
 Editor to create Sprite/Tile data for Game Boy.
-* [Learning GB Programming](https://github.com/emutyworks/Learning-GB-Programming/wiki)   
-Learning Game Boy programming step by step. Let's start game programming with Assembly language.
 
 ## Demo
 https://emutyworks.github.io/GBCMapEditor/
