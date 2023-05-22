@@ -19,4 +19,4 @@ Editor to create Sprite/Tile data for Game Boy.
 ## Demo
 https://emutyworks.github.io/GBCMapEditor/
 
-[![GBCMapEditor](https://img.youtube.com/vi/42A9a3Ad1zE/0.jpg)](https://www.youtube.com/watch?v=42A9a3Ad1zE)
+[![GBCMapEditor](https://img.youtube.com/vi/_yusiUu__4E/0.jpg)](https://www.youtube.com/watch?v=_yusiUu__4E)
