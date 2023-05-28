@@ -10,6 +10,7 @@ Editor to create Sprite/Tile data for Game Boy.
 
 ## Change log
 ```
+- Supported for 4 screens edit.
 - Improved drawing speed during copy processing.
 - Supported for change attributes of BG Map. (BG-to-OAM Priority)
 - Supported for copy Map Table.
