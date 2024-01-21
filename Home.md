@@ -10,6 +10,7 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 
 ## Change log
 ```
+- Supported Edit 128–255 Tiles data.
 - Supported for 4 screens edit.
 - Improved drawing speed during copy processing.
 - Supported for change attributes of BG Map. (BG-to-OAM Priority)
