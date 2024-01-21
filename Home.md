@@ -21,6 +21,6 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 ## Demo
 https://emutyworks.github.io/GBCMapEditor/
 
-<img src="https://pbs.twimg.com/media/FxOxMw8aEAAI-NJ?format=png&name=small">  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/GBCMapEditor.png">  
 
 [![GBCMapEditor](https://img.youtube.com/vi/AtYmvfIaj6A/0.jpg)](https://www.youtube.com/watch?v=AtYmvfIaj6A)
